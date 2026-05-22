@@ -18,11 +18,11 @@ function App() {
         {isDark ? <SunIcon /> : <MoonIcon />}
       </button>
       <ProfileCard
-        name="Nama Kamu"
-        bio="Mahasiswa Ilmu Komputer yang suka membangun sesuatu. Sedang mendalami React, TypeScript, dan DevOps."
-        skills={['React', 'TypeScript', 'Node.js', 'Git']}
-        avatarUrl="https://api.dicebear.com/7.x/avataaars/svg?seed=student"
-        githubUrl="https://github.com/USERNAME_KAMU"
+        name="Mochamad Rasha Dwi Saputra"
+        bio="Mahasiswa Ilmu Komputer yang suka alam"
+        skills={['survival', 'healing', 'roaming', 'roblox','petarung','pejuang','mafia solawat']}
+        avatarUrl="./cublak suweng.jpeg"
+        githubUrl="https://github.com/Rashasisu"
       />
     </div>
   )
